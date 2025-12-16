@@ -1,4 +1,4 @@
-<p align="center"><img src="public/Image/Logo/SIBICE_LOGO.png" width="400" alt="SIBICE Logo"></p>
+<p align="center"><img src="https://res.cloudinary.com/kanero/image/upload/v1765864506/SIBICE_LOGO_w3sjlf.png" width="400" alt="SIBICE Logo"></p>
 
 <p align="center">
 <img src="https://img.shields.io/badge/Laravel-11-red">
